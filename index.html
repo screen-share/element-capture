@@ -378,9 +378,6 @@
                 <p>Run the following steps in parallel:</p>
                 <ol>
                   <li>
-                    <p>Let |E| be |restrictionTarget|.{{RestrictionTarget/[[Element]]}}.</p>
-                  </li>
-                  <li>
                     <p>
                       Update [=this=] video track's
                       <a data-cite="!mediacapture-region/#dfn-crop-states">crop-state</a>
@@ -394,13 +391,13 @@
                     </p>
                     <ol>
                       <li>
-                        If |restrictionTarget| is NOT {{undefined}}, the user agent MUST set
+                        If |restrictionTarget| is not <code>null</code>, the user agent MUST set
                         [=this=] video track's [=restriction-state=] to [=restricted=] and start
                         [=applying the restriction transformation=] to all frames delivered to
                         [=this=] video track with |restrictionTarget| as the target.
                       </li>
                       <li>
-                        If |restrictionTarget| is set to {{undefined}}, the user agent MUST set
+                        If |restrictionTarget| is <code>null</code>, the user agent MUST set
                         [=this=] video track's [=restriction-state=] to [=unrestricted=] and stop
                         [=applying the restriction transformation=] to frames delivered to [=this=]
                         video track.
